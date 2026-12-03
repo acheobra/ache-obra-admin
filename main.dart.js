@@ -81038,7 +81038,7 @@ for(;;)switch(s){case 0:p=q.c
 p.toString
 s=2
 return A.e(A.cr(null,null,!1,null,new A.blN(q,a),p,null,!0,t.y),$async$G1)
-case 2:if(c===!0){q.C9(a==null?"Campanha pr\xe9-configurada criada como pendente e vinculada ao anunciante.":"Autoriza\xe7\xe3o atualizada.")
+case 2:if(c===!0){q.C9(a==null?"Campanha pr\xe9-configurada criada e vinculada ao anunciante, aguardando o preenchimento do an\xfancio.":"Autoriza\xe7\xe3o atualizada.")
 q.lT()}return A.p(null,r)}})
 return A.q($async$G1,r)}}
 A.blR.prototype={
@@ -81501,7 +81501,7 @@ a5=B.e.q(b6.a.a)
 if(a5.length===0)a5="Campanha liberada pelo administrador. Complete os dados do an\xfancio no aplicativo."
 a7=m.at==="limite_populacao"?"cidades":m.ax
 s=10
-return A.e(a3.dk(0,A.J(["usuario_id",a4,"nome","Plano manual aguardando preenchimento","descricao",a5,"pacote_id",null,"abrangencia_tipo",a7,"duracao_dias",l,"data_inicio",null,"data_fim",null,"faixa_etaria","todos","genero","todos","status","pendente","populacao_total",f,"valor_populacao",0,"valor_pacote",0,"valor_midias",0,"valor_desconto",0,"valor_total",0,"detalhes_preco",e,"criado_em",i.bS(),"atualizado_em",i.bS()],b8,b9)).aj(0,"id").lM(0),$async$p0)
+return A.e(a3.dk(0,A.J(["usuario_id",a4,"nome","Plano manual aguardando preenchimento","descricao",a5,"pacote_id",null,"abrangencia_tipo",a7,"duracao_dias",l,"data_inicio",null,"data_fim",null,"faixa_etaria","todos","genero","todos","status","rascunho","populacao_total",f,"valor_populacao",0,"valor_pacote",0,"valor_midias",0,"valor_desconto",0,"valor_total",0,"detalhes_preco",e,"criado_em",i.bS(),"atualizado_em",i.bS()],b8,b9)).aj(0,"id").lM(0),$async$p0)
 case 10:d=d0
 c2=J.k(J.c(d,"id"))
 c5.a=c2
